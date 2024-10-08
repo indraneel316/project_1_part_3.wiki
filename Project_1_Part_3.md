@@ -105,7 +105,7 @@ After enabling static website hosting, AWS will provide an **Endpoint URL** unde
 ---
 
 ## **7. Video Tutorial**
-[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Watch the video](https://img.youtube.com/vi/IvCaNxrP72U/maxresdefault.jpg)](https://youtu.be/IvCaNxrP72U)
 
 ---
 

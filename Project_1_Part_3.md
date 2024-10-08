@@ -1,4 +1,4 @@
-# **S3 Site Setup and Deployment**
+# **Food Recognition System - S3 Site Setup and Deployment **
 
 ## **Overview**
 This overview outlines the steps required to set up and deploy a static website using Amazon S3, including building your project, uploading files, configuring permissions, and enabling static website hosting.
